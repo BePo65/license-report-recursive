@@ -42,12 +42,12 @@
     "semver": "^7.8.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "commit-and-tag-version": "^13.3.0",
+    "@biomejs/biome": "^2.6.9",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "commit-and-tag-version": "^13.5.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0"
+    "lint-staged": "^17.6.3"
   },
   "lint-staged": {
     "**/*": "npx @biomejs/biome check --write ."
